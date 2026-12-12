@@ -11,5 +11,14 @@ def comprueba_tablero_correcto(tablero: list[list[bool]]) -> bool:
     Devuelve:
     bool: True si el tablero es correcto, False en caso contrario.
     """
-    # TODO: Borra este comentario y la instrucción pass, e implementa la función
-    pass
+    if len(tablero) < 5:
+        return False
+    tamaño_filas = len(tablero[0])
+    
+    for i in range(len(tablero)):
+        if len(tablero[i]) != tamaño_filas:
+            return False
+        for j in range(len(tablero[0])):
+            if tablero[i][j] is not True and tablero[i][j] is not False:
+                return False 
+    return True 

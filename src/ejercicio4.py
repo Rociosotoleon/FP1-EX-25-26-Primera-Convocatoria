@@ -13,5 +13,11 @@ def inserta_elementos(lista: list[int], elementos: list[tuple[int, int]]) -> lis
     Devuelve:
     list[int]: Lista con los elementos insertados.
     """
-    # TODO: Borra este comentario y la instrucción pass, e implementa la función
-    pass
+    copia_lista = lista.copy()
+    elementos_invertidos = sorted(elementos, reverse = True)
+    for elem in elementos:
+        posicion = elem[0]
+        if posicion >= 0 and posicion <= len(lista):
+            copia_lista.insert(elem[0], elem[1])
+    return copia_lista
+

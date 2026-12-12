@@ -9,5 +9,11 @@ def aproxima_numero_e(iteraciones: int = 100) -> float:
     Dvuelve:
     float: Aproximación del número e.
     """
-    # TODO: Borra este comentario y la instrucción pass, e implementa la función
-    pass
+    resultado = 1
+    factorial = 1
+    for i in range(1, iteraciones):
+        factorial *= i
+        resultado += (1 / factorial)
+    return resultado 
+
+

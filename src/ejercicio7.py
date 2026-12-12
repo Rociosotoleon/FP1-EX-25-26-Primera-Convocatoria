@@ -24,5 +24,7 @@ def categoria_precio_medio_menor(articulos: list[Articulo]) -> str:
     str: La categoría con la media de precios menor. Si la lista está vacía,
          devuelve una cadena vacía.
     """
-    # TODO: Borra este comentario y la instrucción pass, e implementa la función
-    pass
+    
+    
+
+    

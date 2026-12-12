@@ -10,5 +10,13 @@ def expandir_cadena_incremental(texto: str) -> str:
     Returns:
         str: La cadena expandida.
     """
-    # TODO: Borra este comentario y la instrucción pass, e implementa la función
-    pass
+    posicion = 1
+    res = ""
+    for c in texto:
+        if c != " ":
+            res += c*posicion 
+            posicion += 1
+        else:
+            posicion += 1
+            res += " "
+    return res 

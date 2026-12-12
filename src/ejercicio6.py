@@ -9,6 +9,8 @@ def limpiar_lineas_tetris(tablero: list[list[bool]]) -> int:
     Devuelve:
     int: Número de líneas completas eliminadas.
     """
-    # TODO: Borra este comentario y la instrucción pass, e implementa la función
-    pass
     
+    #for i in range(len(tablero) -1, -1, -1):
+        #for j in range(len(tablero[0])):
+            #if tablero[i][j] == True
+            

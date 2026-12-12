@@ -1,4 +1,4 @@
-from datetime import date
+from datetime import date, timedelta 
 
 def obtener_siguiente_lunes(fecha_referencia: date) -> date:
     """
@@ -11,5 +11,11 @@ def obtener_siguiente_lunes(fecha_referencia: date) -> date:
     Returns:
         date: La fecha del próximo lunes.
     """
-    # TODO: Borra este comentario y la instrucción pass, e implementa la función
-    pass
+    if fecha_referencia.weekday() == 0:
+        proximo_lunes = fecha_referencia + timedelta(days = 7)
+        return proximo_lunes 
+    else:
+        while fecha_referencia.weekday() != 0:
+            fecha_referencia = fecha_referencia + timedelta(days = 1)
+        
+        return fecha_referencia 
